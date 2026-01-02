@@ -1,15 +1,19 @@
+
+
+
+
+
 {
   "name": "react05",
   "version": "1.0.0",
   "description": "rohankharate is boss of your application file",
-  "keywords": [
-    "ROHAN"
-  ],
+  "keywords": ["ROHAN"],
   "license": "ISC",
-  "author": "rohanbhau kharate",
-  "type": "commonjs",
+  "author": "Rohan Kharate",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "parcel index.html",
+    "build": "parcel build index.html"
   },
   "devDependencies": {
     "parcel": "^2.16.3"
@@ -18,7 +22,4 @@
     "react": "^19.2.3",
     "react-dom": "^19.2.3"
   }
-
-
 }
-
